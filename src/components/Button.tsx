@@ -1,6 +1,7 @@
 import React from 'react';
-import { TouchableOpacity, Text, StyleSheet } from 'react-native';
+import { TouchableOpacity, StyleSheet } from 'react-native';
 import { Colors } from '@constants/colors';
+import CText from './CText';
 
 interface ButtonProps {
   title: string;
@@ -14,9 +15,9 @@ const Button: React.FC<ButtonProps> = ({ title, onPress, variant = 'primary' }) 
       style={[styles.button, styles[variant]]} 
       onPress={onPress}
     >
-      <Text style={[styles.text, styles[`${variant}Text`]]}>
+      <CText variant="buttonLarge" style={[styles.text, styles[`${variant}Text`]]}>
         {title}
-      </Text>
+      </CText>
     </TouchableOpacity>
   );
 };
@@ -37,8 +38,7 @@ const styles = StyleSheet.create({
     borderColor: Colors.primary,
   },
   text: {
-    fontSize: 16,
-    fontWeight: '600',
+    // Typography is now handled by CText component
   },
   primaryText: {
     color: Colors.white,

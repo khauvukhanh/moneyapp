@@ -1,0 +1,61 @@
+{
+    "rules": [
+      {
+        "name": "Language & Framework",
+        "content": [
+          "Always use React Native with TypeScript.",
+          "Always use functional components (no class components)."
+        ]
+      },
+      {
+        "name": "Styling",
+        "content": [
+          "Always use StyleSheet.create for styles.",
+          "Never use inline styles.",
+          "Use Flexbox for layout.",
+          "Spacing must be consistent (margin, padding in multiples of 4)."
+        ]
+      },
+      {
+        "name": "Components",
+        "content": [
+          "All text must use <Text>.",
+          "All images must use <Image> with accessible alt-like description.",
+          "Buttons must use <Pressable> unless specified otherwise.",
+          "Break down UI into small reusable components if repeated."
+        ]
+      },
+      {
+        "name": "Architecture & File Structure",
+        "content": [
+          "Each screen must be in its own folder under /src/screens/foldername/",
+          "Separate files: index.tsx, styles.ts, and subcomponents in components folder if needed.",
+          "Follow atomic design: atoms, molecules, organisms where possible."
+        ]
+      },
+      {
+        "name": "Navigation",
+        "content": [
+          "Use React Navigation (StackNavigator).",
+          "Each screen must export a default component and register in navigation if asked.",
+          "Define screen names in navigation/Screens.ts"
+        ]
+      },
+      {
+        "name": "Testing",
+        "content": [
+          "Always generate a simple Jest unit test file for each screen if asked.",
+          "The test must check rendering and one core interaction."
+        ]
+      },
+      {
+        "name": "Code Quality",
+        "content": [
+          "Always add TypeScript types for props.",
+          "Never leave unused imports.",
+          "Always format code with Prettier style: 2 spaces, semicolons, single quotes."
+        ]
+      }
+    ]
+  }
+  

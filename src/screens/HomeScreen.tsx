@@ -1,12 +1,12 @@
 import React from 'react';
 import {
   View,
-  Text,
   StyleSheet,
   SafeAreaView,
 } from 'react-native';
 import { RootStackNavigationProp } from '../types/navigation';
 import Button from '@components/Button';
+import CText from '@components/CText';
 import { formatCurrency } from '@utils/currency';
 
 interface HomeScreenProps {
@@ -17,13 +17,13 @@ const HomeScreen: React.FC<HomeScreenProps> = ({ navigation }) => {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
-        <Text style={styles.title}>Money App</Text>
-        <Text style={styles.subtitle}>Welcome to your financial dashboard</Text>
+        <CText variant="headlineLarge" style={styles.title}>Money App</CText>
+        <CText variant="bodyLarge" style={styles.subtitle}>Welcome to your financial dashboard</CText>
       </View>
       
       <View style={styles.balanceContainer}>
-        <Text style={styles.balanceLabel}>Current Balance</Text>
-        <Text style={styles.balanceAmount}>{formatCurrency(2450.00)}</Text>
+        <CText variant="labelLarge" style={styles.balanceLabel}>Current Balance</CText>
+        <CText variant="currencyLarge" style={styles.balanceAmount}>{formatCurrency(2450.00)}</CText>
       </View>
       
       <View style={styles.actionsContainer}>
@@ -58,13 +58,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   title: {
-    fontSize: 28,
-    fontWeight: 'bold',
     color: 'white',
     marginBottom: 5,
   },
   subtitle: {
-    fontSize: 16,
     color: 'white',
     opacity: 0.8,
   },
@@ -84,13 +81,10 @@ const styles = StyleSheet.create({
     elevation: 5,
   },
   balanceLabel: {
-    fontSize: 16,
     color: '#666',
     marginBottom: 8,
   },
   balanceAmount: {
-    fontSize: 32,
-    fontWeight: 'bold',
     color: '#007AFF',
   },
   actionsContainer: {
